@@ -58,14 +58,7 @@ const AdminMainLayout = () => {
   const token = useAuthStore((state) => !!state.accessToken);
   const useHandleLogout = useLogoutMutation();
 
-  const {
-    data: user,
-    isLoading,
-    isError,
-    error,
-    refetch,
-    isFetching,
-  } = useUser();
+  const { data: user, isLoading } = useUser();
 
   const handleLogout = async () => {
     useHandleLogout.mutate();

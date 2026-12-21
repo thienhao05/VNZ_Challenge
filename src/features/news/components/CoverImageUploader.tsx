@@ -111,7 +111,7 @@ export const CoverImageUploader = ({
   const [completedCrop, setCompletedCrop] = useState<PixelCrop>();
   const [warning, setWarning] = useState<string | null>(null);
   const [isUploading, setIsUploading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const [, setError] = useState<string | null>(null);
 
   const currentAspect =
     ASPECT_OPTIONS.find((a) => a.key === aspectKey) ?? ASPECT_OPTIONS[0];

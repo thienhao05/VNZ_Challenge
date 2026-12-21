@@ -3,12 +3,10 @@ import type { ApiResponse, PaginatedResponse } from "@/shared/types/types";
 import type {
   CreateRecruitmentPayload,
   Department,
-  InterviewSession,
   PublicRecruitmentDetail,
   PublicRecruitmentItem,
   PublicRecruitmentQueryParams,
   RecruitmentApplicationPayload,
-  ScheduleInterviewPayload,
   UpdateRecruitmentPayload,
 } from "./type";
 

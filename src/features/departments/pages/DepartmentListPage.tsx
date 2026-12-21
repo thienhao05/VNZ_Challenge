@@ -19,7 +19,6 @@ import { Loader2, Search, SlidersHorizontal, Trash2 } from "lucide-react";
 import type { ApiResponse, PaginatedResponse } from "@/shared/types/types";
 import type { DepartmentQueryParams } from "@/features/departments/types";
 import type { DepartmentListItem } from "@/features/departments/types";
-import type { AccountListItem } from "@/features/employees/type";
 const LIMIT = 10;
 
 export const DepartmentListPage = () => {

@@ -12,9 +12,7 @@ import {
   Landmark,
   ArrowRight,
   ExternalLink,
-  LogOut,
 } from "lucide-react";
-import { useLogoutMutation } from "@/features/auth/hooks/useAuth";
 
 const CORE_VALUES = [
   {

@@ -350,7 +350,6 @@ const RecruitmentDetails = () => {
   const [applyOpen, setApplyOpen] = useState(false);
 
   const detail = data?.value;
-  const isClosed = detail?.status === "Closed";
 
   if (isError) {
     return (

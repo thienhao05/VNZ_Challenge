@@ -15,7 +15,7 @@ export const useUpdateProfileMutation = () => {
     }) => {
       return userApi.updateProfile(userId, data);
     },
-    onSuccess: (res) => {
+    onSuccess: () => {
       toast.success("Cập nhật hồ sơ thành công!");
 
       queryClient.invalidateQueries({ queryKey: ["me"] });

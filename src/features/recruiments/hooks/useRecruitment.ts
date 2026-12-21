@@ -3,12 +3,10 @@ import type {
   CreateRecruitmentPayload,
   PublicRecruitmentQueryParams,
   RecruitmentApplicationPayload,
-  ScheduleInterviewPayload,
   UpdateRecruitmentPayload,
 } from "../type";
 import { publicApi } from "../services";
 import { publicKeys } from "@/features/publicNews/hooks/usePublicNewsList";
-import { queryClient } from "@/lib/queryClient";
 
 // ─── GET /departments ───────────────────────────────────────────────────────────
 export const useDepartments = () => {
