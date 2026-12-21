@@ -10,7 +10,6 @@ import {
   ArrowRight,
   Loader2,
   RefreshCw,
-  Home,
 } from "lucide-react";
 import { Button } from "@/shared/components/ui/button";
 import {

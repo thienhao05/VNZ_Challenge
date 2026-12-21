@@ -63,11 +63,7 @@ export const NewsListPage = () => {
     sortOrder: "desc",
   });
 
-  const {
-    mutate: deleteNews,
-    isPending: isDeleting, // Logic preserved, even if unused in current UI
-    variables: deletingId,
-  } = useDeleteNews();
+  const { mutate: deleteNews } = useDeleteNews();
 
   const isFirstRender = useRef(true);
   useEffect(() => {

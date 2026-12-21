@@ -1,7 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import ScheduleFilterBar from "../components/ScheduleFilterBar";
-import PendingLeaveBanner from "@/features/leave-application/components/PendingLeaveBanner";
 import ScheduleCalendar from "../components/ScheduleCalendar";
 import ScheduleStatusBadge from "../components/ScheduleStatusBadge";
 import "react-big-calendar/lib/css/react-big-calendar.css";

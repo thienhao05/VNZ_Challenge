@@ -3,19 +3,12 @@ import { useParams, Link } from "react-router-dom";
 import { Button } from "@/shared/components/ui/button";
 import { Card, CardContent } from "@/shared/components/ui/card";
 import { Separator } from "@/shared/components/ui/separator";
-import {
-  useNewsDetail,
-  useDeleteNewsImage,
-  useUploadNewsImages,
-} from "../hooks/useNews";
+import { useNewsDetail } from "../hooks/useNews";
 import { NewsStatusBadge } from "../components/NewsStatusBadge";
 import CommentSection from "@/features/publicNews/components/CommentSection";
-import { Loader2, Trash2, Upload } from "lucide-react";
-import { useRef } from "react";
 
 export const NewsDetailPage = () => {
   const { id } = useParams<{ id: string }>();
-  const fileInputRef = useRef<HTMLInputElement>(null);
 
   const { data, isLoading, isError } = useNewsDetail(id!);
   if (isLoading) {

@@ -23,7 +23,6 @@ import {
   TrendingUp,
   CalendarDays,
   ArrowRight,
-  Sparkles,
   X,
   Eye,
 } from "lucide-react";

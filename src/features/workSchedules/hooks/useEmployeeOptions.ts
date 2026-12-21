@@ -40,10 +40,16 @@ export function useEmployeeOptions() {
 
       const options: EmployeeOption[] = list
         .filter((a) => a.role === "Employee")
-        .map((a) => ({
-          id: a.user.id, // = userId, dùng cho WorkSchedule.employeeId
-          name: `${a.user.firstName} ${a.user.lastName}`.trim(),
-        }));
+        .flatMap((a) =>
+          a.user
+            ? [
+                {
+                  id: a.user.id, // = userId, dùng cho WorkSchedule.employeeId
+                  name: `${a.user.firstName} ${a.user.lastName}`.trim(),
+                },
+              ]
+            : [],
+        );
 
       return options;
     },

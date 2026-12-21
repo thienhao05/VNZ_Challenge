@@ -1,6 +1,6 @@
 import { useAuthStore } from "@/features/auth/store";
 import type { RequireAuthProps, UserRole } from "@/shared/types";
-import { Navigate, Outlet, useLocation } from "react-router-dom";
+import { Navigate, Outlet } from "react-router-dom";
 
 const RequireAuth = ({ allowedRoles }: RequireAuthProps) => {
   // ⚠️ QUAN TRỌNG: Chỉ check hydration status, KHÔNG check token validity
@@ -9,7 +9,6 @@ const RequireAuth = ({ allowedRoles }: RequireAuthProps) => {
 
   const isHydrated = (useAuthStore.getState() as any)._hydrated ?? false;
   const role = useAuthStore((state) => state.role) as UserRole | null;
-  const location = useLocation();
 
   // Nếu store chưa hydrate từ localStorage, đợi
   if (!isHydrated) {

@@ -16,7 +16,7 @@ export interface AuthActions {
 export const useAuthStore = create<AuthState & AuthActions>()(
   devtools(
     persist(
-      (set, get) => ({
+      (set) => ({
         accessToken: null,
         role: null,
         _hydrated: false,
@@ -35,7 +35,7 @@ export const useAuthStore = create<AuthState & AuthActions>()(
       {
         name: "VNZ_Challenge",
         storage: createJSONStorage(() => localStorage),
-        onRehydrateStorage: () => (state) => {
+        onRehydrateStorage: () => () => {
           // console.log("[Auth Store] Rehydration completed");
           // if (state) {
           //   state._hydrated = true;
